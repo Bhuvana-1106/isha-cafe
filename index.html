@@ -3,129 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102b4e" />
   <meta name="description" content="Isha Café — thoughtfully brewed coffee, fresh bites, and a warm place to belong." />
-  <title>Isha Café — Sip. Savor. Stay.</title>
+  <title>Isha Café — A little blue, a lot of warmth</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="header" id="top">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Isha Café home">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M32 47c-10 0-17-7-17-17V17h34v13c0 10-7 17-17 17Z" fill="currentColor"/>
-          <path d="M49 23h3a8 8 0 0 1 0 16h-5" fill="none" stroke="currentColor" stroke-width="4"/>
-          <path d="M25 12c-5-6 5-7 0-13M38 12c-5-6 5-7 0-13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-          <path d="M23 36c5 5 13 5 18 0" fill="none" stroke="#f8f1e7" stroke-width="3" stroke-linecap="round"/>
-        </svg>
-        <span>Isha <b>Café</b></span>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
-      <div class="nav-links">
-        <a href="#menu">Menu</a>
-        <a href="#story">Our Story</a>
-        <a href="#membership">Membership</a>
-        <a href="#facilities">Facilities</a>
-      </div>
-      <a class="nav-order" href="#order">Order online <span>↗</span></a>
+      <a class="brand" href="#top" aria-label="Isha Café home"><span class="brand-mark">i<span>✳</span></span><span>Isha <b>Café</b></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#membership">Membership</a><a href="#facilities">The space</a></div>
+      <a class="nav-order" href="#order">Order a little joy <span>↗</span></a>
     </nav>
   </header>
-
   <main>
     <section class="hero">
       <div class="hero-copy container">
-        <p class="eyebrow">Freshly brewed • Bengaluru</p>
-        <h1>Good coffee.<br><em>Better moments.</em></h1>
-        <p class="hero-sub">Thoughtfully sourced beans, comforting bites, and a corner made for your best conversations.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#menu">Explore menu</a>
-          <a class="text-link" href="#facilities">Visit Isha <span>→</span></a>
-        </div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEW FAVOURITE CORNER · BENGALURU</p>
+        <h1>Slow mornings.<br><em>Good things.</em></h1>
+        <p class="hero-sub">Thoughtfully brewed coffee, fresh-from-the-oven bites, and a little space to make the day yours.</p>
+        <div class="hero-actions"><a class="button button-blue" href="#menu">Find your favourite <span>→</span></a><a class="text-link" href="#story">A little about us <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-stars">★★★★★</span><span>Made with care, poured with love</span></div>
       </div>
-      <div class="hero-art" aria-label="A fresh cup of Isha café coffee">
-        <div class="sun"></div>
-        <div class="coffee-orb"><div class="cup"><span class="steam s1"></span><span class="steam s2"></span><div class="coffee"></div></div></div>
-      </div>
+      <div class="hero-art" aria-hidden="true"><div class="hero-photo"></div><div class="hero-blob"></div><div class="hero-cup"><span class="cup-steam">〰</span><span class="cup-mark">isha</span></div><div class="floating-tag">Your slow<br><b>down spot.</b></div></div>
+      <div class="hero-bottom container"><span>GOOD COFFEE, GOOD COMPANY</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
-
-    <section class="marquee" aria-label="Café highlights">
-      <div><span>Single origin beans</span><i>✦</i><span>Baked fresh daily</span><i>✦</i><span>Member rewards</span><i>✦</i><span>Free Wi-Fi</span></div>
-    </section>
-
-    <section class="menu-section" id="menu">
+    <section class="ticker"><div><span>☕ Freshly roasted</span><i>✳</i><span>🌿 Local ingredients</span><i>✳</i><span>💙 Made for lingering</span><i>✳</i><span>🥐 Baked every morning</span><i>✳</i><span>☕ Freshly roasted</span><i>✳</i><span>🌿 Local ingredients</span><i>✳</i></div></section>
+    <section class="menu-section section-pad" id="menu">
       <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">Made fresh, served with love</p><h2>Today’s favourites</h2></div>
-          <div class="tabs" role="tablist" aria-label="Menu categories">
-            <button class="tab active" data-category="coffee">Coffee</button>
-            <button class="tab" data-category="bites">Bites</button>
-            <button class="tab" data-category="sweet">Sweet</button>
-          </div>
-        </div>
-        <div class="menu-grid" id="menuGrid"></div>
+        <div class="section-heading"><div><p class="eyebrow">A menu with a little heart</p><h2>Something lovely<br><em>for every mood.</em></h2></div><p class="section-intro">Little rituals, big flavours. Everything is prepared fresh, just for you.</p></div>
+        <div class="menu-toolbar"><div class="tabs" role="tablist" aria-label="Menu categories"><button class="tab active" data-category="coffee" role="tab" aria-selected="true">Coffee</button><button class="tab" data-category="bites" role="tab" aria-selected="false">Little bites</button><button class="tab" data-category="sweet" role="tab" aria-selected="false">Something sweet</button></div><span class="menu-caption">A few house favourites <span>✳</span></span></div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
       </div>
     </section>
-
     <section class="story" id="story">
-      <div class="story-image"><div class="image-window"><div class="plant plant-one">❧</div><div class="plant plant-two">❧</div><div class="table"><span></span></div></div></div>
-      <div class="story-copy">
-        <p class="eyebrow">Our little corner</p>
-        <h2>Come for the coffee.<br><em>Stay for the feeling.</em></h2>
-        <p>Isha was created as a place to pause—a warm, welcoming café where familiar faces meet fresh flavours. Everything we make begins with care, from locally roasted beans to recipes baked in our kitchen.</p>
-        <a class="text-link" href="#facilities">Discover our space <span>→</span></a>
-      </div>
+      <div class="story-image"><div class="story-photo"><div class="photo-sticker">A little<br>more <b>slow.</b></div></div><span class="image-caption">A place to pause, in the middle of it all.</span></div>
+      <div class="story-copy"><p class="eyebrow">A note from Isha</p><h2>Come as you are.<br><em>Stay a little longer.</em></h2><p>Isha is a small love letter to slowing down. We made a welcoming corner for familiar faces, new friends, and the simple joy of a really good cup of coffee.</p><p>Our beans are thoughtfully sourced, our bakes come out fresh each morning, and there’s always room at the table.</p><a class="text-link blue-link" href="#facilities">Take a peek around <span>→</span></a><div class="signature">With warmth, <span>Isha</span></div></div>
     </section>
-
-    <section class="membership" id="membership">
-      <div class="container membership-inner">
-        <div>
-          <p class="eyebrow light">The Isha Circle</p>
-          <h2>Your everyday,<br><em>made sweeter.</em></h2>
-        </div>
-        <div class="membership-perks">
-          <div><strong>10%</strong><span>off every order</span></div>
-          <div><strong>2×</strong><span>reward points</span></div>
-          <div><strong>1</strong><span>birthday treat</span></div>
-        </div>
-        <a class="button button-cream" href="#order">Join for ₹299 <span>→</span></a>
-      </div>
-    </section>
-
-    <section class="facilities" id="facilities">
-      <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">More than a café</p><h2>Made for your day</h2></div></div>
-        <div class="facility-grid">
-          <article><span class="facility-icon">⌁</span><h3>Fast Wi-Fi</h3><p>Plug in, log on, and settle in for focused hours.</p></article>
-          <article><span class="facility-icon">⌂</span><h3>Cozy corners</h3><p>Quiet nooks and sunny tables for every kind of visit.</p></article>
-          <article><span class="facility-icon">♬</span><h3>Soft evenings</h3><p>Live acoustics and easy playlists after sunset.</p></article>
-          <article><span class="facility-icon">♧</span><h3>Garden seating</h3><p>Fresh air, leafy views, and room to breathe.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="order" id="order">
-      <div class="container order-inner">
-        <div><p class="eyebrow">Your favourites, ready soon</p><h2>Craving Isha?</h2></div>
-        <form id="orderForm">
-          <label><span>Choose your item</span><select id="orderItem" required><option value="">Select a favourite</option><option>Isha Signature Latte</option><option>Hazelnut Cold Brew</option><option>Classic Croissant</option><option>Dark Chocolate Tart</option></select></label>
-          <label><span>Your name</span><input id="customerName" required placeholder="Name" /></label>
-          <button class="button button-dark" type="submit">Add to order <span>→</span></button>
-        </form>
-      </div>
-    </section>
+    <section class="membership" id="membership"><div class="membership-shape"></div><div class="container membership-inner"><div class="membership-copy"><p class="eyebrow light">A seat saved for you</p><h2>Good things<br>come <em>full circle.</em></h2><p>Join our little circle for lovely perks every time you drop by.</p><a class="button button-white" href="#join">Meet your membership <span>→</span></a></div><div class="membership-card"><div class="member-card-top"><span class="mini-brand">✳ ISHA CAFÉ</span><span class="member-chip">THE REGULARS CLUB</span></div><div class="member-orbit">i</div><div class="member-card-bottom"><div><span>YOUR LITTLE PERKS</span><strong>10% off · points · birthday treat</strong></div><span class="card-spark">✳</span></div></div></div></section>
+    <section class="join-section" id="join"><div class="container join-inner"><div><p class="eyebrow">The Isha Circle</p><h2>Let’s make it <em>official.</em></h2><p class="join-copy">Join for ₹299 and enjoy 10% off, double points, and a birthday treat.</p></div><form id="membershipForm" class="join-form"><label><span>Your name</span><input name="name" id="memberName" autocomplete="name" placeholder="What should we call you?" required maxlength="80"></label><label><span>Email address</span><input name="email" id="memberEmail" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label><button class="button button-blue" type="submit">Join the circle <span>→</span></button><p class="form-hint">We’ll only use your email for your membership details.</p></form></div></section>
+    <section class="facilities section-pad" id="facilities"><div class="container"><div class="section-heading"><div><p class="eyebrow">Make yourself at home</p><h2>A little room<br><em>for everything.</em></h2></div><p class="section-intro">Catch up, get things done, or do absolutely nothing. We’ve got you.</p></div><div class="facility-grid"><article><span class="facility-icon">⌁</span><span class="facility-number">01 / FOCUS</span><h3>Good Wi-Fi, great coffee</h3><p>Your laptop’s happy place, with plenty of plugs and refills.</p></article><article><span class="facility-icon">⌂</span><span class="facility-number">02 / COMFORT</span><h3>Find your cosy corner</h3><p>Sunny tables, soft seats, and space to settle in.</p></article><article><span class="facility-icon">♬</span><span class="facility-number">03 / GATHER</span><h3>Little moments together</h3><p>Easy evenings, small celebrations, and good conversation.</p></article><article><span class="facility-icon">♧</span><span class="facility-number">04 / OUTSIDE</span><h3>A breath of fresh air</h3><p>Leafy garden seating for a slower kind of afternoon.</p></article></div></div></section>
+    <section class="order-section" id="order"><div class="container order-inner"><div class="order-heading"><p class="eyebrow light">Your favourite, on its way</p><h2>Let’s get you<br><em>something good.</em></h2><p>Send us your pick and we’ll get it ready at the café.</p></div><form id="orderForm" class="order-form"><label><span>Your name</span><input id="customerName" name="name" autocomplete="name" placeholder="Name" maxlength="80" required></label><label><span>Choose a favourite</span><select id="orderItem" name="item" required><option value="">Pick something lovely</option><option>Isha Signature Latte</option><option>Hazelnut Cold Brew</option><option>Spanish Flat White</option><option>Garden Pesto Toast</option><option>Classic Croissant</option><option>Isha Breakfast Bowl</option><option>Dark Chocolate Tart</option><option>Berry Cheesecake</option><option>Basque Burnt Cheesecake</option></select></label><div class="order-last-row"><label><span>Quantity</span><input id="orderQuantity" name="quantity" type="number" min="1" max="20" value="1" required></label><button class="button button-white" type="submit">Send order request <span>→</span></button></div><p class="form-hint">This sends a pickup request to the café. Payment is handled in person.</p></form></div></section>
   </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="#top"><span>Isha <b>Café</b></span></a>
-      <p>Open daily • 7:30 AM — 10:30 PM</p>
-      <div class="social"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">fb</a></div>
-    </div>
-  </footer>
-
-  <div class="toast" id="toast" role="status">Added to your order</div>
-  <script src="script.js"></script>
+  <footer><div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark">i<span>✳</span></span><span>Isha <b>Café</b></span></a><p>Open daily · 7:30 AM — 10:30 PM<br><span>Bengaluru, India</span></p><a class="back-top" href="#top">Back to the sunshine ↑</a><span class="footer-note">MADE WITH A LITTLE HEART ✳</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
